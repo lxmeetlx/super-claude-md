@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo $PATH)",
+      "Bash(node:*)",
+      "Read(/usr/local/**)",
+      "Bash(npm install:*)",
+      "Bash(sudo npm install:*)",
+      "Bash(claudia:*)",
+      "Bash(sudo ln:*)",
+      "WebFetch(domain:github.com)",
+      "Read(/usr/local/**)",
+      "Read(/usr/local/**)",
+      "Read(/usr/local/lib/node_modules/@anthropic-ai/claude-code/**)",
+      "Read(/usr/local/lib/node_modules/@anthropic-ai/claude-code/**)",
+      "Read(/usr/local/**)",
+      "Read(/usr/local/bin/**)",
+      "Read(/usr/local/bin/**)",
+      "Bash(npm root:*)",
+      "Bash(npm ls:*)",
+      "Read(/usr/local/lib/node_modules/@anthropic-ai/claude-code/**)",
+      "Bash(claude --version)",
+      "Bash(sudo chown:*)",
+      "Bash(npm cache clean:*)",
+      "Bash(yarn global add:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm config set:*)",
+      "Bash(brew install:*)",
+      "Bash(pipx install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
